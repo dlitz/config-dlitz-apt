@@ -1,0 +1,190 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.0
+Source: config-dlitz-apt
+Binary: config-dlitz-apt-aptly config-dlitz-apt-bookworm-backports config-dlitz-apt-bullseye-backports config-dlitz-apt-trixie-backports
+Architecture: all source
+Version: 0.0.9
+Checksums-Md5:
+ c3a3e02bff02c75570fc2f33d2b74ace 1327 config-dlitz-apt_0.0.9.dsc
+ d4a2584be9f2f3e84641c3b5ef9e2267 6468 config-dlitz-apt-aptly_0.0.9_all.deb
+ 2b1a7845c941f32b4b1b4bd369b696b8 6664 config-dlitz-apt-bookworm-backports_0.0.9_all.deb
+ 459f8678979e0e70f7bc3eaee7efd154 5772 config-dlitz-apt-bullseye-backports_0.0.9_all.deb
+ 864641e3645990ddd01a836e38a8ffbc 6500 config-dlitz-apt-trixie-backports_0.0.9_all.deb
+Checksums-Sha1:
+ f7ed697f07cc72b8b090d4e75b607f0e4a6e3f8e 1327 config-dlitz-apt_0.0.9.dsc
+ 5edc211a68311c87195a9551770c994d73818ced 6468 config-dlitz-apt-aptly_0.0.9_all.deb
+ a310d248354f163ed928e38c605e7bda0af7981d 6664 config-dlitz-apt-bookworm-backports_0.0.9_all.deb
+ 93fcc7ab013dff3ebcf7d13500609ed50077e633 5772 config-dlitz-apt-bullseye-backports_0.0.9_all.deb
+ d11b7e6b737b1e6830cb8fa1b533f0a3f5399afa 6500 config-dlitz-apt-trixie-backports_0.0.9_all.deb
+Checksums-Sha256:
+ 3f4f9bf8fad6a7270955d83e36ac8224095158c0e75908488d3c2609b2071826 1327 config-dlitz-apt_0.0.9.dsc
+ 7329d9a0deb63025d77c5b43dc9dc2ec86d3a1ad8f245a4e89cbeb1479256bf4 6468 config-dlitz-apt-aptly_0.0.9_all.deb
+ a0a650a5062dbaf1eb7ade8e8aa0e9d428f78b853a30f9b0b1b6df9899974fe4 6664 config-dlitz-apt-bookworm-backports_0.0.9_all.deb
+ c3aecd45b2669180e61475fa1ea44ded4fb5aefd41fd56087bf04cd94d8225aa 5772 config-dlitz-apt-bullseye-backports_0.0.9_all.deb
+ 60f25196e436ed3d70a507517f581542d9359b504dac7bbc3b9c52d0bb08a0e7 6500 config-dlitz-apt-trixie-backports_0.0.9_all.deb
+Build-Origin: Debian
+Build-Architecture: amd64
+Build-Date: Tue, 22 Dec 2026 20:04:41 -0600
+Installed-Build-Depends:
+ autoconf (= 2.72-3.1),
+ automake (= 1:1.17-4),
+ autopoint (= 0.23.1-2),
+ autotools-dev (= 20240727.1),
+ base-files (= 13.8+deb13u8),
+ base-passwd (= 3.6.7),
+ bash (= 5.2.37-2+b10),
+ binutils (= 2.44-3),
+ binutils-common (= 2.44-3),
+ binutils-x86-64-linux-gnu (= 2.44-3),
+ bsdextrautils (= 2.41.5-0+deb13u1),
+ bsdutils (= 1:2.41.5-0+deb13u1),
+ build-essential (= 12.12),
+ bzip2 (= 1.0.8-6),
+ config-dlitz-keyrings (= 0.0.9),
+ coreutils (= 9.7-3),
+ cpp (= 4:14.2.0-1),
+ cpp-14 (= 14.2.0-19),
+ cpp-14-x86-64-linux-gnu (= 14.2.0-19),
+ cpp-x86-64-linux-gnu (= 4:14.2.0-1),
+ dash (= 0.5.12-12),
+ debconf (= 1.5.91),
+ debhelper (= 13.24.2),
+ debianutils (= 5.23.2),
+ dh-autoreconf (= 20),
+ dh-strip-nondeterminism (= 1.14.1-2),
+ diffutils (= 1:3.10-4),
+ dpkg (= 1.22.22),
+ dpkg-dev (= 1.22.22),
+ dwz (= 0.15-1+b1),
+ file (= 1:5.46-5),
+ findutils (= 4.10.0-3),
+ g++ (= 4:14.2.0-1),
+ g++-14 (= 14.2.0-19),
+ g++-14-x86-64-linux-gnu (= 14.2.0-19),
+ g++-x86-64-linux-gnu (= 4:14.2.0-1),
+ gcc (= 4:14.2.0-1),
+ gcc-14 (= 14.2.0-19),
+ gcc-14-base (= 14.2.0-19),
+ gcc-14-x86-64-linux-gnu (= 14.2.0-19),
+ gcc-x86-64-linux-gnu (= 4:14.2.0-1),
+ gettext (= 0.23.1-2),
+ gettext-base (= 0.23.1-2),
+ grep (= 3.11-4),
+ groff-base (= 1.23.0-9),
+ gzip (= 1.13-1+deb13u1),
+ hostname (= 3.25),
+ init-system-helpers (= 1.69~deb13u1),
+ intltool-debian (= 0.35.0+20060710.6),
+ libacl1 (= 2.3.2-2+b1),
+ libarchive-zip-perl (= 1.68-1),
+ libasan8 (= 14.2.0-19),
+ libatomic1 (= 14.2.0-19),
+ libattr1 (= 1:2.5.2-3),
+ libaudit-common (= 1:4.0.2-2+deb13u1),
+ libaudit1 (= 1:4.0.2-2+deb13u1),
+ libbinutils (= 2.44-3),
+ libblkid1 (= 2.41.5-0+deb13u1),
+ libbz2-1.0 (= 1.0.8-6),
+ libc-bin (= 2.41-12+deb13u5),
+ libc-dev-bin (= 2.41-12+deb13u5),
+ libc6 (= 2.41-12+deb13u5),
+ libc6-dev (= 2.41-12+deb13u5),
+ libcap-ng0 (= 0.8.5-4+b1),
+ libcap2 (= 1:2.75-10+deb13u1+b3),
+ libcc1-0 (= 14.2.0-19),
+ libcrypt-dev (= 1:4.4.38-1),
+ libcrypt1 (= 1:4.4.38-1),
+ libctf-nobfd0 (= 2.44-3),
+ libctf0 (= 2.44-3),
+ libdb5.3t64 (= 5.3.28+dfsg2-9),
+ libdebconfclient0 (= 0.280),
+ libdebhelper-perl (= 13.24.2),
+ libdpkg-perl (= 1.22.22),
+ libelf1t64 (= 0.192-4),
+ libfile-stripnondeterminism-perl (= 1.14.1-2),
+ libgcc-14-dev (= 14.2.0-19),
+ libgcc-s1 (= 14.2.0-19),
+ libgdbm-compat4t64 (= 1.24-2),
+ libgdbm6t64 (= 1.24-2),
+ libgmp10 (= 2:6.3.0+dfsg-3),
+ libgomp1 (= 14.2.0-19),
+ libgprofng0 (= 2.44-3),
+ libhogweed6t64 (= 3.10.1-1),
+ libhwasan0 (= 14.2.0-19),
+ libisl23 (= 0.27-1),
+ libitm1 (= 14.2.0-19),
+ libjansson4 (= 2.14-2+b3),
+ liblastlog2-2 (= 2.41.5-0+deb13u1),
+ liblsan0 (= 14.2.0-19),
+ liblzma5 (= 5.8.1-1+deb13u2),
+ libmagic-mgc (= 1:5.46-5),
+ libmagic1t64 (= 1:5.46-5),
+ libmd0 (= 1.1.0-2+b1),
+ libmount1 (= 2.41.5-0+deb13u1),
+ libmpc3 (= 1.3.1-1+b3),
+ libmpfr6 (= 4.2.2-1),
+ libnettle8t64 (= 3.10.1-1),
+ libpam-modules (= 1.7.0-5),
+ libpam-modules-bin (= 1.7.0-5),
+ libpam-runtime (= 1.7.0-5),
+ libpam0g (= 1.7.0-5),
+ libpcre2-8-0 (= 10.46-1~deb13u3),
+ libperl5.40 (= 5.40.1-6+deb13u1),
+ libpipeline1 (= 1.5.8-1),
+ libquadmath0 (= 14.2.0-19),
+ libseccomp2 (= 2.6.0-2),
+ libselinux1 (= 3.8.1-1),
+ libsframe1 (= 2.44-3),
+ libsmartcols1 (= 2.41.5-0+deb13u1),
+ libsqlite3-0 (= 3.46.1-7+deb13u2),
+ libssl3t64 (= 3.5.9-1~deb13u1),
+ libstdc++-14-dev (= 14.2.0-19),
+ libstdc++6 (= 14.2.0-19),
+ libsystemd0 (= 257.13-1~deb13u1),
+ libtinfo6 (= 6.5+20250216-2),
+ libtool (= 2.5.4-4),
+ libtsan2 (= 14.2.0-19),
+ libubsan1 (= 14.2.0-19),
+ libuchardet0 (= 0.0.8-1+b2),
+ libudev1 (= 257.13-1~deb13u1),
+ libunistring5 (= 1.3-2),
+ libuuid1 (= 2.41.5-0+deb13u1),
+ libxml2 (= 2.12.7+dfsg+really2.9.14-2.1+deb13u3),
+ libzstd1 (= 1.5.7+dfsg-1),
+ linux-libc-dev (= 6.12.117-1),
+ m4 (= 1.4.19-8),
+ make (= 4.4.1-2),
+ man-db (= 2.13.1-1),
+ mawk (= 1.3.4.20250131-1),
+ ncurses-base (= 6.5+20250216-2),
+ ncurses-bin (= 6.5+20250216-2),
+ openssl-provider-legacy (= 3.5.9-1~deb13u1),
+ patch (= 2.8-2+deb13u1),
+ perl (= 5.40.1-6+deb13u1),
+ perl-base (= 5.40.1-6+deb13u1),
+ perl-modules-5.40 (= 5.40.1-6+deb13u1),
+ po-debconf (= 1.0.21+nmu1),
+ rpcsvc-proto (= 1.4.3-1),
+ sed (= 4.9-2+deb13u1),
+ sensible-utils (= 0.0.25),
+ sq (= 1.3.1-2+b2),
+ sysvinit-utils (= 3.14-4),
+ tar (= 1.35+dfsg-3.1),
+ util-linux (= 2.41.5-0+deb13u1),
+ xz-utils (= 5.8.1-1+deb13u2),
+ zlib1g (= 1:1.3.dfsg+really1.3.1-1+deb13u1)
+Environment:
+ DEB_BUILD_OPTIONS="parallel=8"
+ LANG="C.UTF-8"
+ LC_ALL="C.UTF-8"
+ SOURCE_DATE_EPOCH="1797991390"
+
+-----BEGIN PGP SIGNATURE-----
+
+iIYEARYKAC4WIQTWkd0xNWtIORg6n8DjQLK2WJpUpAUCayssURAcZGxpdHpAZGxp
+dHoubmV0AAoJEONAsrZYmlSk5swBAN2ZiIcQPlYjm0syHCf7GH/iJfeYlwSF+qN3
+Em3jakoxAP43hfHaxkcayaVL32w9ZoGlxvHZAj70z0y15tJovofQDA==
+=Awn9
+-----END PGP SIGNATURE-----

@@ -1,0 +1,54 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 22 Dec 2026 20:05:01 CST
+Source: config-dlitz-apt
+Binary: config-dlitz-apt-aptly config-dlitz-apt-bookworm-backports config-dlitz-apt-bullseye-backports config-dlitz-apt-trixie-backports
+Architecture: source all
+Version: 0.0.9
+Distribution: dlitz-aptly
+Urgency: medium
+Maintainer: Darsey Litzenberger <dlitz@dlitz.net>
+Changed-By: Darsey Litzenberger <dlitz@dlitz.net>
+Description:
+ config-dlitz-apt-aptly - Apt sources for dlitz-aptly repo
+ config-dlitz-apt-bookworm-backports - Apt sources for bookworm-backports-dlitz repo
+ config-dlitz-apt-bullseye-backports - Apt sources for bullseye-backports-dlitz repo
+ config-dlitz-apt-trixie-backports - Apt sources for trixie-backports-dlitz repo
+Checksums-Sha1:
+ f7ed697f07cc72b8b090d4e75b607f0e4a6e3f8e 1327 config-dlitz-apt_0.0.9.dsc
+ a175f07d0e00d2483ed95c4e48a6e6f7ba385041 6320 config-dlitz-apt_0.0.9.tar.xz
+ 5edc211a68311c87195a9551770c994d73818ced 6468 config-dlitz-apt-aptly_0.0.9_all.deb
+ a310d248354f163ed928e38c605e7bda0af7981d 6664 config-dlitz-apt-bookworm-backports_0.0.9_all.deb
+ 93fcc7ab013dff3ebcf7d13500609ed50077e633 5772 config-dlitz-apt-bullseye-backports_0.0.9_all.deb
+ d11b7e6b737b1e6830cb8fa1b533f0a3f5399afa 6500 config-dlitz-apt-trixie-backports_0.0.9_all.deb
+ da0290a70b69b7b9cdb82cf59a32b5cca6d8c131 6442 config-dlitz-apt_0.0.9_amd64.buildinfo
+Checksums-Sha256:
+ 3f4f9bf8fad6a7270955d83e36ac8224095158c0e75908488d3c2609b2071826 1327 config-dlitz-apt_0.0.9.dsc
+ e6bfb9776a3110440d36fc39eeeb834758142cf7accf4b4d7553b89c90c80e0e 6320 config-dlitz-apt_0.0.9.tar.xz
+ 7329d9a0deb63025d77c5b43dc9dc2ec86d3a1ad8f245a4e89cbeb1479256bf4 6468 config-dlitz-apt-aptly_0.0.9_all.deb
+ a0a650a5062dbaf1eb7ade8e8aa0e9d428f78b853a30f9b0b1b6df9899974fe4 6664 config-dlitz-apt-bookworm-backports_0.0.9_all.deb
+ c3aecd45b2669180e61475fa1ea44ded4fb5aefd41fd56087bf04cd94d8225aa 5772 config-dlitz-apt-bullseye-backports_0.0.9_all.deb
+ 60f25196e436ed3d70a507517f581542d9359b504dac7bbc3b9c52d0bb08a0e7 6500 config-dlitz-apt-trixie-backports_0.0.9_all.deb
+ 021a07243763e803cedc1c3ab57ed583f87d9d93707c9f6ac80fc437f0f65d83 6442 config-dlitz-apt_0.0.9_amd64.buildinfo
+Changes:
+ config-dlitz-apt (0.0.9) dlitz-aptly; urgency=medium
+ .
+   * Fix missing '.' for blank lines on indented public key in *.sources
+Files:
+ c3a3e02bff02c75570fc2f33d2b74ace 1327 admin optional config-dlitz-apt_0.0.9.dsc
+ 3cd44cf5603bfcab53c72b2efcb408b9 6320 admin optional config-dlitz-apt_0.0.9.tar.xz
+ d4a2584be9f2f3e84641c3b5ef9e2267 6468 admin optional config-dlitz-apt-aptly_0.0.9_all.deb
+ 2b1a7845c941f32b4b1b4bd369b696b8 6664 admin optional config-dlitz-apt-bookworm-backports_0.0.9_all.deb
+ 459f8678979e0e70f7bc3eaee7efd154 5772 admin optional config-dlitz-apt-bullseye-backports_0.0.9_all.deb
+ 864641e3645990ddd01a836e38a8ffbc 6500 admin optional config-dlitz-apt-trixie-backports_0.0.9_all.deb
+ a8b93601bbda582573fcf4c772057839 6442 admin optional config-dlitz-apt_0.0.9_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iIYEARYKAC4WIQTWkd0xNWtIORg6n8DjQLK2WJpUpAUCayssVBAcZGxpdHpAZGxp
+dHoubmV0AAoJEONAsrZYmlSkANQA/0mVrz2jOK+cEpDpGCX1MHRK4ubVi7cHhzXi
+QvfPQ0lPAP9oW64ig2pFvh91vtfw7Q1zXeUTEYJqEkLmxCQlD8UvCQ==
+=y/aD
+-----END PGP SIGNATURE-----
