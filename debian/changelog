@@ -1,3 +1,9 @@
+config-dlitz-apt (0.0.9) dlitz-aptly; urgency=medium
+
+  * Fix missing '.' for blank lines on indented public key in *.sources
+
+ -- Darsey Litzenberger <dlitz@dlitz.net>  Tue, 22 Dec 2026 20:03:10 -0600
+
 config-dlitz-apt (0.0.8) dlitz-aptly; urgency=medium
 
   * Makefile: Fix some missing dependencies
