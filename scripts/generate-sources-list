@@ -37,15 +37,20 @@ if cat "$@" | grep -q 'BEGIN PGP PUBLIC KEY BLOCK'; then
     exit 1
 fi
 
-cat "$@" | gpg --batch --enarmor > "$tf"
-sed -Ee '
-    s/^-----(.*) PGP ARMORED FILE-----/-----\1 PGP PUBLIC KEY BLOCK-----/;
-    /^Comment: /d;
-    s/^(.)/\1/;
-    s/^(\.*)$/.\1/;
-    #/^-----END PGP PUBLIC KEY BLOCK-----/Q0;    # Exit status 0
-    #$Q47;   # Error if we reach the end of the file without seeing a public key block
-' < "$tf" > "$tf2"
+if command -v sq >/dev/null; then
+    cat "$@" | sq packet armor > "$tf2"
+else
+    cat "$@" | gpg --batch --enarmor > "$tf"
+    sed -Ee '
+        s/^-----(.*) PGP ARMORED FILE-----/-----\1 PGP PUBLIC KEY BLOCK-----/;
+        /^Comment: /d;
+        s/^(.)/\1/;
+        s/^(\.*)$/.\1/;
+        #/^-----END PGP PUBLIC KEY BLOCK-----/Q0;    # Exit status 0
+        #$Q47;   # Error if we reach the end of the file without seeing a public key block
+    ' < "$tf" > "$tf2"
+fi
+
 perl -e '
 sub indent ($) {
     my ($ind) = @_;
