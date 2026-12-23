@@ -1,0 +1,57 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 22 Dec 2026 19:49:23 CST
+Source: config-dlitz-apt
+Binary: config-dlitz-apt-aptly config-dlitz-apt-bookworm-backports config-dlitz-apt-bullseye-backports config-dlitz-apt-trixie-backports
+Architecture: source all
+Version: 0.0.8
+Distribution: dlitz-aptly
+Urgency: medium
+Maintainer: Darsey Litzenberger <dlitz@dlitz.net>
+Changed-By: Darsey Litzenberger <dlitz@dlitz.net>
+Description:
+ config-dlitz-apt-aptly - Apt sources for dlitz-aptly repo
+ config-dlitz-apt-bookworm-backports - Apt sources for bookworm-backports-dlitz repo
+ config-dlitz-apt-bullseye-backports - Apt sources for bullseye-backports-dlitz repo
+ config-dlitz-apt-trixie-backports - Apt sources for trixie-backports-dlitz repo
+Checksums-Sha1:
+ 5ce9b8db51357762151d47ebfac4297049d55f32 1327 config-dlitz-apt_0.0.8.dsc
+ 973c479c65046c5d97416c8fb00b6dcbe87bf384 6272 config-dlitz-apt_0.0.8.tar.xz
+ 11f1b41459e8daabbfbd7f151c480ec357e202b0 6432 config-dlitz-apt-aptly_0.0.8_all.deb
+ 41a42c1d800967b65bb56a614e0db425d7cdae71 6616 config-dlitz-apt-bookworm-backports_0.0.8_all.deb
+ 6b03dbf744dbe9b8f6b630a1ecb191a63f2e3678 5728 config-dlitz-apt-bullseye-backports_0.0.8_all.deb
+ 3a126b10f37256440dc36a7d090993fdcf7abdcf 6452 config-dlitz-apt-trixie-backports_0.0.8_all.deb
+ e441776262d6b33e7c3e6baba90bcbc8913df933 6442 config-dlitz-apt_0.0.8_amd64.buildinfo
+Checksums-Sha256:
+ cbd004019325e839dbb0a0368261dfa6c0ac50b035ea6c88416d3abe8b27511e 1327 config-dlitz-apt_0.0.8.dsc
+ 90a77861ee0353959e04a3db89b95e3a410be8789ea48154b3990a9885d7de50 6272 config-dlitz-apt_0.0.8.tar.xz
+ aace5a23f75b3e906cd6d9e5f891dd9111f0a8e8f196658f40f5eae2473dc773 6432 config-dlitz-apt-aptly_0.0.8_all.deb
+ 61f7333c6bba1ac760caf9066f95a2bc67b4799d12957dc0695aedf99830c154 6616 config-dlitz-apt-bookworm-backports_0.0.8_all.deb
+ da40dbe5a065f289e2359494d3a4f8947b6e67feffa97d9888828985482ca441 5728 config-dlitz-apt-bullseye-backports_0.0.8_all.deb
+ 2df521d3424a3096f17636e9e575ceba86a41b1b91988566bee41caa84038de6 6452 config-dlitz-apt-trixie-backports_0.0.8_all.deb
+ 4c82118d6814834858361f089dc33cc15822681e926196cd3667a958e15c3efa 6442 config-dlitz-apt_0.0.8_amd64.buildinfo
+Changes:
+ config-dlitz-apt (0.0.8) dlitz-aptly; urgency=medium
+ .
+   * Makefile: Fix some missing dependencies
+   * Update keyrings/dlitz-aptly.gpg to config-dlitz-keyrings=0.0.9
+   * Update to Standards-Version: 4.7.4
+   * build-depends: Allow sequoia-pgp (sq) to be used instead of gnupg
+Files:
+ 55209e662368d679fb300a42a473d15b 1327 admin optional config-dlitz-apt_0.0.8.dsc
+ fc7dec1e51b24e842393f63835b88082 6272 admin optional config-dlitz-apt_0.0.8.tar.xz
+ f07cc76ed8b7b962fa81594e6b621a5e 6432 admin optional config-dlitz-apt-aptly_0.0.8_all.deb
+ 0dfef6c83643a93bbf7a801c93414a15 6616 admin optional config-dlitz-apt-bookworm-backports_0.0.8_all.deb
+ b904faf64dffcb36d91095c32a71b0b2 5728 admin optional config-dlitz-apt-bullseye-backports_0.0.8_all.deb
+ fbca168ce3624e4175ff77ab773597e4 6452 admin optional config-dlitz-apt-trixie-backports_0.0.8_all.deb
+ 56788eac9c0ce69c292a9d364217a5c5 6442 admin optional config-dlitz-apt_0.0.8_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iIYEARYKAC4WIQTWkd0xNWtIORg6n8DjQLK2WJpUpAUCaysoqxAcZGxpdHpAZGxp
+dHoubmV0AAoJEONAsrZYmlSkf44A/3ZDtbHlAZNW07HCTAeUsGnzHG3XptVBUu3d
+EzuVIgv4AP4srP4n/0lzxSGpqRZTjXAnnkTiChKleUQ9MU4RC7dgDg==
+=fu/P
+-----END PGP SIGNATURE-----
