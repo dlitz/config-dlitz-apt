@@ -17,7 +17,7 @@ mrproper: clean
 	rm -rf tmp/output
 	-rmdir --ignore-fail-on-non-empty --parents tmp
 
-install: all
+install: all keyrings/dlitz-aptly.gpg sources.list.d $(wildcard sources.list.d/*.sources)
 	install -m0644 -D -t $(DESTDIR)/etc/apt/sources.list.d sources.list.d/*.sources
 	install -m0644 -D -T keyrings/dlitz-aptly.gpg $(DESTDIR)/etc/apt/keyrings/bullseye-backports-dlitz.gpg
 
